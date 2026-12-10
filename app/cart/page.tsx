@@ -1794,9 +1794,7 @@ export default function CartPage() {
                       text-[#F1E5A1]/30
                     "
                   >
-                    Delivery fee will
-                    be calculated at
-                    checkout.
+                    Choose your payment method at checkout.
                   </p>
 
                   <button
